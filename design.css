@@ -1,0 +1,125 @@
+/* General page styling */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #F1EFF7;
+    margin: 30px;
+    padding: 20px;
+    border: 2px black;
+    border-radius: 13px;
+}
+
+/* main container */
+.maincontainer  {
+    background-color: #D9D1E8;
+    margin: 20px auto;
+    padding: 30px;
+    border: 2px solid silver;
+    border-radius: 12px;
+    width: 80%;
+}
+
+/* headersection */
+.header {
+    margin-bottom: 15px;
+    padding: 20px;
+    border: 2px solid silver;
+    border-radius: 12px;
+    text-align: center;
+    text-decoration-line: underline;
+    background-color: #FFFFFF;
+    color: #353448;
+}
+
+/* welcome section */
+.welcome {
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 2px solid silver;
+    border-radius: 12px;
+    box-sizing: content-box;
+    background-color: #FFFFFF;
+}
+
+/* about me section */
+.aboutme {
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 2px solid silver;
+    border-radius: 12px;
+    box-sizing: content-box;
+    background-color: #FFFFFF;
+}
+
+/* container section */
+.container {
+    gap: 20px;
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 20px;
+}
+
+/* INTERESTS */
+.INTERESTS {
+     margin-bottom: 20px;
+    padding: 20px;
+    border: 2px solid silver;
+    border-radius: 12px;
+    box-sizing: content-box;
+    background-color: #FFFFFF; ;
+}
+
+/* SKILLS */
+.SKILLS {
+     margin-bottom: 20px;
+    padding: 20px;
+    border: 2px solid silver;
+    border-radius: 12px;
+    box-sizing: content-box;
+    background-color: #FFFFFF;
+}
+
+/* PROJECTS */
+.PROJECTS {
+     margin-bottom: 20px;
+    padding: 20px;
+    border: 2px solid silver;
+    border-radius: 12px;
+    box-sizing: content-box;
+    border-color: #FFFFFF;
+    background-color: #FFFFFF;
+}
+
+/* links */
+.links {
+     margin-bottom: 20px;
+    padding: 20px;
+    border: 2px solid silver;
+    border-radius: 12px;
+    box-sizing: content-box;
+    background-color: #D9D1E8;
+}
+
+/* ME */
+.ME {
+    text-align: center;
+    padding: 20px;
+}
+.ME img {
+    border: 2px solid silver;
+    border-radius: 12px;
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .container{
+        flex-direction: column;
+    }
+}
